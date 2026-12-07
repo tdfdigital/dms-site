@@ -70,5 +70,5 @@ echo
 echo "=============================================================="
 echo " Pronto! O site novo está em https://$DOM"
 echo " www.$DOM e novo.$DOM redirecionam para ele."
-echo " Backup do Caddyfile: $BACKUP"
+echo " Backup do Caddyfile: ${BACKUP:-(não precisou mudar)}"
 echo "=============================================================="
