@@ -429,7 +429,7 @@ function admin_settings(): void
 {
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         foreach (settings_fields() as $group) foreach ($group as $k => [$label, $type]) {
-            if ($type === 'password') { if ((string)($_POST[$k] ?? '') !== '') set_setting($k, (string)$_POST[$k]); continue; }
+            if ($type === 'password') { $pw = trim((string)($_POST[$k] ?? '')); if ($pw !== '') set_setting($k, $pw); continue; }
             $v = $type === 'textarea' ? trim((string)($_POST[$k] ?? '')) : post_str($k);
             if ($type === 'url' && $v !== '' && !preg_match('~^https?://~i', $v)) $v = 'https://' . ltrim($v, '/');
             if ($type === 'url' && $v !== '' && !safe_url($v)) $v = '';
