@@ -17,21 +17,34 @@ function send_mail(string $to, string $subject, string $text, ?string $replyTo =
         $h = parse_url((string)cfg('site_url'), PHP_URL_HOST) ?: 'localhost';
         return @mail($to, $subj, $text, "From: site@$h\r\nContent-Type: text/plain; charset=UTF-8\r\n" . ($replyTo ? "Reply-To: $replyTo\r\n" : ''));
     }
-    try {
-        smtp_send($host, (int)setting('smtp_port', '587'), $user, (string)setting('smtp_pass', ''), $user, $fromName, $to, $subj, $text, $replyTo);
-        return true;
-    } catch (Throwable $e) {
-        log_line('mail.log', 'falha para ' . $to . ': ' . $e->getMessage());
-        return false;
+    $port = (int)setting('smtp_port', '587');
+    $ports = array_values(array_unique([$port, $port === 465 ? 587 : 465]));
+    foreach ($ports as $i => $p) {
+        try {
+            smtp_send($host, $p, $user, (string)setting('smtp_pass', ''), $user, $fromName, $to, $subj, $text, $replyTo);
+            if ($i > 0) log_line('mail.log', "enviado pela porta $p (a porta $port falhou)");
+            return true;
+        } catch (Throwable $e) {
+            log_line('mail.log', "falha para $to (porta $p): " . $e->getMessage());
+            // usuário/senha recusados: não adianta tentar outra porta
+            if (str_contains($e->getMessage(), '→ 535') || str_contains($e->getMessage(), '→ 5')) return false;
+        }
     }
+    return false;
 }
 
 function smtp_send(string $host, int $port, string $user, string $pass, string $from, string $fromName, string $to, string $subj, string $text, ?string $replyTo): void
 {
     $ctx = stream_context_create(['ssl' => ['verify_peer' => true, 'verify_peer_name' => true, 'peer_name' => $host]]);
     $remote = ($port === 465 ? 'ssl://' : 'tcp://') . $host . ':' . $port;
+    while (openssl_error_string() !== false) { /* limpa erros antigos */ }
     $s = @stream_socket_client($remote, $errno, $errstr, 20, STREAM_CLIENT_CONNECT, $ctx);
-    if (!$s) throw new RuntimeException("conexão: $errstr");
+    if (!$s) {
+        $ssl = [];
+        while (($m = openssl_error_string()) !== false) $ssl[] = $m;
+        $last = error_get_last()['message'] ?? '';
+        throw new RuntimeException(trim("conexão com $remote: [$errno] $errstr " . implode(' | ', $ssl) . ' ' . $last));
+    }
     stream_set_timeout($s, 20);
     $read = function () use ($s): string {
         $out = '';
