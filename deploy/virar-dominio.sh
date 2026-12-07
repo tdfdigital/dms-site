@@ -26,18 +26,25 @@ if getent ahostsv6 "$DOM" | grep -q ':'; then
 fi
 
 echo "== Caddy: o site passa a responder em $DOM =="
-grep -q "^novo\.$DOM {" "$CADDYFILE" || { echo "PAREI: não achei o bloco novo.$DOM no Caddyfile."; exit 2; }
+if ! grep -Eq "^[[:space:]]*novo\.${DOM//./\\.}([[:space:]]|,|\{)" "$CADDYFILE"; then
+  echo "PAREI: não achei o bloco novo.$DOM no Caddyfile. Linhas com o domínio:"; grep -n "$DOM" "$CADDYFILE" || true; exit 2
+fi
+if grep -Eq "^[[:space:]]*${DOM//./\\.}[[:space:]]*," "$CADDYFILE"; then echo "O site já responde em $DOM. Nada a fazer."; exit 0; fi
 BACKUP="$CADDYFILE.antes-da-virada.$(date +%Y%m%d%H%M%S)"
 cp -a "$CADDYFILE" "$BACKUP"
 python3 - "$CADDYFILE" "$DOM" <<'PY'
-import sys
+import re, sys
 p, dom = sys.argv[1], sys.argv[2]
 s = open(p).read()
-old = f"novo.{dom} {{\n"
-new = (f"{dom}, www.{dom}, novo.{dom} {{\n"
-       f"\t@outros host www.{dom} novo.{dom}\n"
-       f"\tredir @outros https://{dom}{{uri}} permanent\n")
-s = s.replace(old, new, 1)
+pat = re.compile(r"^([ \t]*)novo\." + re.escape(dom) + r"[ \t]*\{[ \t]*\r?\n", re.M)
+m = pat.search(s)
+if not m:
+    sys.exit("bloco não encontrado")
+ind = m.group(1)
+new = (f"{ind}{dom}, www.{dom}, novo.{dom} {{\n"
+       f"{ind}\t@outros host www.{dom} novo.{dom}\n"
+       f"{ind}\tredir @outros https://{dom}{{uri}} permanent\n")
+s = s[:m.start()] + new + s[m.end():]
 open(p, "w").write(s)
 PY
 if ! caddy validate --config "$CADDYFILE" --adapter caddyfile >/dev/null; then
