@@ -19,8 +19,8 @@ bloqueio de tentativas, "esqueci a senha" e fotos reprocessadas.
 
 ## 1. Criar o endereço de teste
 
-O DNS de dmscalibracao.com.br fica na **Hostinger** (hPanel → Domínios → dmscalibracao.com.br → DNS).
-Acrescente só este registro:
+O DNS de dmscalibracao.com.br fica na **Hostinger** (hPanel → Domínios → DNS → dmscalibracao.com.br).
+Registro já criado em 07/12/2026:
 
 | Tipo | Nome | Aponta para | TTL |
 |---|---|---|---|
@@ -66,10 +66,10 @@ bash /root/dms/deploy/atualizar.sh
 ## 3. Colocar no endereço principal
 
 Quando aprovar o site novo:
-1. No hPanel, no DNS de dmscalibracao.com.br, troque os registros **A** de `@` e `www` para `189.24.19.60`
-   (apague os AAAA de `@` e `www`, se existirem). **Não mexa nos MX.**
+1. No hPanel, no DNS de dmscalibracao.com.br, apague o **ALIAS `@`** (aponta para o CDN da Hostinger) e o
+   **CNAME `www`**, e crie no lugar **A `@` → 189.24.19.60** e **A `www` → 189.24.19.60**.
+   **Não mexa nos MX, TXT (SPF/DMARC) nem nos CNAME de e-mail** (`hostingermail-*`, `autodiscover`, `autoconfig`).
 2. Depois que o DNS atualizar, na VPS: `bash /var/www/dms/deploy/virar-dominio.sh`
-3. Em **Configurações** do painel, troque nada: o endereço do site é atualizado pelo script.
 
 Os endereços antigos (`/index.php/servicos/...`, `/index.php/produtos/...`, `/index.php/contato`) são redirecionados
 sozinhos para os novos, então o Google e links antigos continuam funcionando.
