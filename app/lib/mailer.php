@@ -51,10 +51,14 @@ function smtp_send(string $host, int $port, string $user, string $pass, string $
         while (($line = fgets($s, 1024)) !== false) { $out .= $line; if (strlen($line) < 4 || $line[3] === ' ') break; }
         return $out;
     };
-    $cmd = function (string $c, array $ok) use ($s, $read): string {
+    // $rotulo: o que aparece no log em caso de erro (nunca o comando com usuário/senha)
+    $cmd = function (string $c, array $ok, ?string $rotulo = null) use ($s, $read): string {
         fwrite($s, $c . "\r\n");
         $r = $read();
-        if (!in_array((int)substr($r, 0, 3), $ok, true)) throw new RuntimeException(trim(preg_replace('/AUTH.*/', 'AUTH ...', $c) ?? '') . ' → ' . trim($r));
+        if (!in_array((int)substr($r, 0, 3), $ok, true)) {
+            $mostra = $rotulo ?? (str_starts_with($c, 'From:') ? 'DATA (mensagem)' : $c);
+            throw new RuntimeException($mostra . ' → ' . trim($r));
+        }
         return $r;
     };
     $read();
@@ -66,8 +70,8 @@ function smtp_send(string $host, int $port, string $user, string $pass, string $
         $cmd("EHLO $me", [250]);
     }
     $cmd('AUTH LOGIN', [334]);
-    $cmd(base64_encode($user), [334]);
-    $cmd(base64_encode($pass), [235]);
+    $cmd(base64_encode($user), [334], 'usuário (e-mail)');
+    $cmd(base64_encode($pass), [235], 'senha');
     $cmd("MAIL FROM:<$from>", [250]);
     $cmd("RCPT TO:<$to>", [250, 251]);
     $cmd('DATA', [354]);
