@@ -30,14 +30,25 @@ Não mexa nos outros registros, principalmente os **MX** (e-mails comercial@ etc
 
 ## 2. Instalar na VPS (a mesma do Jornal Espaço e da Marcelo Simon)
 
-No **PowerShell do PC**:
-```
-scp "D:\Desktop\Projeto\dms\dms.zip" root@189.24.19.60:/root/
-```
+O código fica no GitHub (`tdfdigital/dms-site`, privado). A VPS baixa direto de lá com uma **chave de leitura**
+(deploy key), que só lê este repositório.
 
-Na **VPS** (`ssh root@189.24.19.60`):
+**Primeira vez** — na VPS (`ssh root@189.24.19.60`):
 ```
-cd /root && rm -rf dms && mkdir dms && cd dms && unzip -q ../dms.zip
+ssh-keygen -t ed25519 -N "" -f /root/.ssh/dms_deploy -C "vps-dms"
+cat /root/.ssh/dms_deploy.pub
+```
+Copie a linha que aparecer e cole no GitHub em **dms-site → Settings → Deploy keys → Add deploy key**
+(título: `VPS`, **sem** marcar "Allow write access"). Depois, ainda na VPS:
+```
+cat >> /root/.ssh/config <<'CFG'
+Host github-dms
+  HostName github.com
+  User git
+  IdentityFile /root/.ssh/dms_deploy
+  IdentitiesOnly yes
+CFG
+cd /root && git clone git@github-dms:tdfdigital/dms-site.git dms
 bash /root/dms/deploy/adicionar-caddy.sh novo.dmscalibracao.com.br
 ```
 O script mostra os sites atuais e pergunta antes de mudar algo. Ele faz backup do Caddyfile, acrescenta só o bloco
@@ -46,6 +57,11 @@ da DMS e volta o arquivo original se der qualquer erro. O site ganha usuário Li
 No final ele mostra o **código de instalação** e a **senha do banco**. Abra `https://novo.dmscalibracao.com.br`,
 preencha o instalador e **guarde o endereço secreto do painel** que aparece no fim.
 Na instalação, os 5 serviços, 15 produtos, slides, diferenciais e páginas do site antigo já entram sozinhos.
+
+**Atualizações** (depois que algo novo for enviado ao GitHub):
+```
+bash /root/dms/deploy/atualizar.sh
+```
 
 ## 3. Colocar no endereço principal
 

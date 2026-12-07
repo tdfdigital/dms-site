@@ -37,7 +37,7 @@ read -r -p $'\nPosso continuar? Os apps atuais não serão alterados. (s/n) ' OK
 export DEBIAN_FRONTEND=noninteractive
 echo "== Instalando PHP $PHPV (não afeta os apps em Node) =="
 apt-get update -y
-apt-get install -y php$PHPV-fpm php$PHPV-mysql php$PHPV-gd php$PHPV-curl php$PHPV-mbstring php$PHPV-xml php$PHPV-intl php$PHPV-cli unzip
+apt-get install -y php$PHPV-fpm php$PHPV-mysql php$PHPV-gd php$PHPV-curl php$PHPV-mbstring php$PHPV-xml php$PHPV-intl php$PHPV-cli unzip rsync git
 
 echo "== Banco de dados =="
 if systemctl is-active --quiet mysql || systemctl is-active --quiet mariadb; then
@@ -55,7 +55,7 @@ mysql -e "GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,ALTER,INDEX ON dmscalibracao.
 echo "== Usuário próprio do site e arquivos =="
 id dms >/dev/null 2>&1 || useradd --system --home "$DESTINO" --shell /usr/sbin/nologin dms
 mkdir -p "$DESTINO"
-cp -a "$ORIGEM/." "$DESTINO/"
+rsync -a --exclude ".git/" "$ORIGEM/" "$DESTINO/"
 rm -f "$DESTINO/app/config.php" "$DESTINO/dms.zip"
 chown -R root:dms "$DESTINO"
 chown -R dms:dms "$DESTINO/storage" "$DESTINO/public/uploads"
