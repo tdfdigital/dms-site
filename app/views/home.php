@@ -1,7 +1,7 @@
 <?php if ($slides): ?>
 <section class="hero" aria-roledescription="carrossel" aria-label="Destaques">
   <?php foreach ($slides as $i => $s): ?>
-  <div class="slide<?= $i === 0 ? ' on' : '' ?>" style="--bg:url('<?= e(img_url($s['image'])) ?>')" <?= $i ? 'aria-hidden="true"' : '' ?>>
+  <div class="slide<?= $i === 0 ? ' on' : '' ?>" <?= $s['image'] ? 'style="--bg:url(\'' . e(img_url($s['image'])) . '\')"' : '' ?> <?= $i ? 'aria-hidden="true"' : '' ?>>
     <div class="wrap slide-in">
       <?php if ($s['subtitle']): ?><p class="eyebrow"><?= e($s['subtitle']) ?></p><?php endif ?>
       <?= $i === 0 ? '<h1>' : '<h2 class="h1">' ?><?= e($s['title']) ?><?= $i === 0 ? '</h1>' : '</h2>' ?>
