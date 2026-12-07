@@ -26,10 +26,13 @@ if getent ahostsv6 "$DOM" | grep -q ':'; then
 fi
 
 echo "== Caddy: o site passa a responder em $DOM =="
+if grep -Eq "^[[:space:]]*${DOM//./\\.}[[:space:]]*," "$CADDYFILE"; then
+  echo "O Caddyfile já tem $DOM. Só confiro e recarrego."
+  caddy validate --config "$CADDYFILE" --adapter caddyfile >/dev/null && systemctl reload caddy
+else
 if ! grep -Eq "^[[:space:]]*novo\.${DOM//./\\.}([[:space:]]|,|\{)" "$CADDYFILE"; then
   echo "PAREI: não achei o bloco novo.$DOM no Caddyfile. Linhas com o domínio:"; grep -n "$DOM" "$CADDYFILE" || true; exit 2
 fi
-if grep -Eq "^[[:space:]]*${DOM//./\\.}[[:space:]]*," "$CADDYFILE"; then echo "O site já responde em $DOM. Nada a fazer."; exit 0; fi
 BACKUP="$CADDYFILE.antes-da-virada.$(date +%Y%m%d%H%M%S)"
 cp -a "$CADDYFILE" "$BACKUP"
 python3 - "$CADDYFILE" "$DOM" <<'PY'
@@ -51,6 +54,7 @@ if ! caddy validate --config "$CADDYFILE" --adapter caddyfile >/dev/null; then
   echo "ERRO na configuração. Voltando o original."; cp -a "$BACKUP" "$CADDYFILE"; exit 1
 fi
 systemctl reload caddy || { echo "ERRO ao recarregar. Voltando o original."; cp -a "$BACKUP" "$CADDYFILE"; systemctl reload caddy || true; exit 1; }
+fi
 
 echo "== Endereço oficial do site =="
 sed -i "s#'site_url' => '[^']*'#'site_url' => 'https://$DOM'#" "$DESTINO/app/config.php"
