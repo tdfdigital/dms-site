@@ -1,0 +1,9 @@
+app/config.php
+storage/logs/*
+storage/sessions/*
+!storage/**/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep
+*.zip
+
+storage/tutorial/*

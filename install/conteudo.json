@@ -1,0 +1,364 @@
+{
+ "settings": {
+  "site_name": "DMS Calibrações e Inspeções",
+  "site_description": "Calibração rastreada RBC, qualificação térmica, calibração de válvulas de segurança, manutenção de balanças e inspeção NR-13 em Goiânia. Instrumentos de medição.",
+  "phone": "(62) 3911-3057",
+  "whatsapp": "(62) 9 8409-6930",
+  "email": "comercial@dmscalibracao.com.br",
+  "contact_email": "comercial@dmscalibracao.com.br",
+  "hours": "Seg a Sex, 08:00 às 18:00",
+  "address": "Rua C-160, 680, Jardim América, Goiânia - GO",
+  "client_area_url": "https://dms.calibre.software/sistema/login/",
+  "home_services_text": "O que oferecemos para nossos clientes. Conheça nossos serviços e saiba um pouco mais sobre cada um deles.",
+  "home_products_text": "Os melhores produtos para sua empresa se manter sempre atualizada e bem equipada!",
+  "home_why_text": "Nossos diferenciais no mercado. Conheça as particularidades que fazem toda a diferença.",
+  "mission": "Utilizar nossa experiência para criar soluções inovadoras e de grande retorno para os nossos clientes, preservando sempre nossos valores, a negociação justa e a qualidade no atendimento técnico às empresas.",
+  "vision": "Através de nossos pensamentos e ideias, união, criatividade, dinamismo e ousadia, fornecer produtos e serviços com a máxima qualidade, buscando inovações tecnológicas no mercado e a satisfação total de nossos clientes.",
+  "values": "Honestidade em tudo o que fazemos.\nConfiança nas pessoas e no trabalho que elas podem realizar.\nRespeito pelas pessoas de forma geral, suas crenças, opções individuais e sua cultura."
+ },
+ "setting_images": {
+  "logo": "images/logo4.png",
+  "favicon": "images/logo1.png",
+  "img_about": "images/2019/01/30/quem-somos.jpg",
+  "img_cta": "images/2019/01/30/quem-somos-2.jpg"
+ },
+ "items": [
+  {
+   "kind": "servico",
+   "slug": "calibracao-rastreada-rbc",
+   "title": "Calibração Rastreada RBC",
+   "sort": 1,
+   "summary": "Conjunto de operações que estabelece a correspondência entre o estímulo e a resposta de um instrumento de medir, com certificados rastreados à RBC.",
+   "image": "images/2019/01/31/calibracao-rastreada.jpg",
+   "image2": "images/2019/01/31/calibracaodetalhes.jpg",
+   "content": "<h2>O que é calibração?</h2><p>É o conjunto de operações que estabelece, em condições específicas, a correspondência entre o estímulo e a resposta de um instrumento de medir, sistema de medição ou transdutor de medição. O resultado de uma calibração pode permitir a determinação de um ou mais parâmetros da curva característica que relaciona o estímulo à resposta ou os valores de grandezas correspondentes às divisões de escalas indefinidas de um instrumento de medir, ou seja, estabelece a relação entre os valores indicados por um instrumento de medição, ou valores representados por uma medida materializada, ou um material de referência, e os valores correspondentes das grandezas estabelecidas por padrões.</p><p>Os nossos certificados são rastreados à RBC – Rede Brasileira de Calibração e individualizados, gerados através de um software avançado para o gerenciamento das atividades de emissão de certificados elaborados de acordo com a norma NBR ISO/IEC 17025, com capacidade de gerenciamento das calibrações dos padrões, intervenções e controle das periodicidades.</p><p>Nosso laboratório está apto a realizar calibrações, pois atende requisitos técnicos e organizacionais, como por exemplo: padrões, pessoal qualificado, estrutura de laboratórios com ambiente controlado, procedimentos técnicos de calibração e avaliação de incerteza de medição.</p><p>Os serviços de calibração podem ser realizados nas instalações dos clientes ou em um de nossos laboratórios.</p><p>Em uma época em que o comércio se encontra cada vez mais globalizado, não existe mais espaço para produtos de baixa qualidade. Para as empresas é crucial a manutenção e melhoria da qualidade de seus produtos e processos. A qualidade deve ser obtida a qualquer custo, o que só acontece quando utilizamos equipamentos de medição confiáveis e devidamente calibrados.</p>",
+   "list1_title": "Grandezas físicas que calibramos",
+   "list1": "Dimensional\nEletricidade\nAnalítica\nForça e Torque\nMassa\nPressão\nVazão\nViscosidade\nAcústica\nÓptica\nTemperatura e Umidade\nVolume e Massa Específica\nTempo, Frequência e Rotação"
+  },
+  {
+   "kind": "servico",
+   "slug": "qualificacao-termica",
+   "title": "Qualificação Térmica",
+   "sort": 2,
+   "summary": "Processo que assegura a confiabilidade por meio da verificação da homogeneidade térmica no interior da câmara e de testes biológicos e químicos.",
+   "image": "images/2019/01/31/qualificacao.jpg",
+   "image2": "images/2019/01/31/qualificacaodetalhes.jpg",
+   "content": "<h2>O que é qualificação térmica?</h2><p>A Qualificação Térmica é um processo que tem como objetivo assegurar a confiabilidade do processo por intermédio da verificação da homogeneidade térmica no interior da câmara e a realização de testes biológicos e químicos, contribuindo assim para minimizar possíveis falhas de esterilização e danos em produtos e embalagens.</p><p>A DMS possui uma equipe capacitada e dedicada à realização de Qualificação Térmica em autoclaves, estufas de incubação, termodesinfectoras, lavadoras e câmaras climáticas. Realiza também a Validação de Processos Térmicos como os ciclos de esterilização, despirogenização, incubação e liofilização.</p><p>Para a realização da Qualificação Térmica de Equipamentos e a validação de Processos Térmicos contamos com coletores de dados de última geração, atendendo assim as exigências de normas e regulamentos. Temos alta confiabilidade nos resultados, que são obtidos criptografados e são invioláveis.</p><p>Nossos relatórios são conclusivos, de fácil interpretação e atendem as especificações técnicas da norma ABNT NBR ISO 17665-1 (Esterilização de Produtos para Saúde) e da RDC 15 (ANVISA).</p>",
+   "list1_title": "Exemplos de equipamentos que atendemos",
+   "list1": "Autoclaves\nLavadoras – Termodesinfectoras e Ultrassônica\nEstufas – Incubadoras e Secagem\nEstufa de Esterilização e Despirogenização\nCâmara Climática e Sala para estudo de Estabilidade\nCâmara Fria, Freezer, Ultra Freezer e Refrigerador"
+  },
+  {
+   "kind": "servico",
+   "slug": "calibracao-em-valvulas-de-seguranca",
+   "title": "Calibração em Válvulas de Segurança e Alívio",
+   "sort": 3,
+   "summary": "Ensaios e calibração de válvulas de segurança instaladas em vasos de pressão, tubulações, caldeiras, autoclaves, reatores e compressores, conforme a NR-13.",
+   "image": "images/2019/01/31/valvula.jpg",
+   "image2": "images/2019/01/31/valvuladetalhes.jpg",
+   "content": "<h2>Ensaios e calibração em válvulas de segurança e alívio</h2><p>Com relação à NR-13, podemos destacar a necessidade das indústrias em atender as Calibrações e Ensaios em Válvulas de Segurança que se encontram instaladas em vasos de pressão, tubulações e qualquer equipamento que deva possuir uma proteção contra sobrepressão, como por exemplo: caldeiras, autoclaves, reatores e compressores.</p><p>A DMS, visando atender essa necessidade de mercado, oferece serviço de calibração e manutenção de válvulas de segurança/alívio. Contamos com uma equipe técnica qualificada e disposta a atender o cliente com desempenho e eficiência.</p><p>Nossos ensaios de calibração são realizados conforme as especificações e/ou recomendações das normas ABNT NB-284, NR-13, IBP Guia 10, ASME Seção I e VIII.</p>",
+   "list1_title": "Principais etapas da calibração e ensaio",
+   "list1": "Retirada das válvulas do local instalado\nTeste de recebimento: funcionamento na bancada, vazamento e pressão de abertura\nCalibração com a pressão de abertura\nTeste de estanqueidade\nTeste de abertura, com 3 ensaios de abertura e fechamento\nLacração da válvula\nIdentificação e fixação de etiqueta\nReinstalação no local\nEmissão de certificado de calibração de acordo com as exigências da norma NBR ISO/IEC 17025",
+   "list2_title": "Se a válvula apresentar vazamentos, também realizamos",
+   "list2": "Desmontagem completa da válvula\nAvaliação dos componentes internos e fundidos\nLimpeza dos fundidos\nLapidação da sede e obturador com pasta de diamante\nSubstituição das peças quebradas ou danificadas\nMontagem da válvula\nPintura externa"
+  },
+  {
+   "kind": "servico",
+   "slug": "manutencao-balancas",
+   "title": "Manutenção de Balanças",
+   "sort": 4,
+   "summary": "Verificações regulares e troca de peças no momento certo para garantir o máximo tempo de atividade da sua balança com custo mínimo.",
+   "image": "images/2019/01/31/balancas.jpg",
+   "image2": "images/2019/01/31/balancasdetalhes1.jpg",
+   "content": "<h2>Como é realizada a manutenção em balanças?</h2><p>As balanças muitas vezes ficam sujeitas a ambientes hostis e à alta utilização de processos durante sua vida útil. Por isso, verificações regulares do equipamento se fazem necessárias para garantir tempo de atividade máximo com custo mínimo. A DMS otimiza o tempo de atividade do seu equipamento e fornece suporte quando e onde for necessário.</p><p>Os materiais que se desgastam durante a operação normal devem ser substituídos regularmente. Uma substituição oportuna de peças desgastadas garante a qualidade contínua do desempenho do equipamento.</p><p>Nossos técnicos sabem o momento certo para substituir esses itens para garantir o tempo de atividade do equipamento e a constante conformidade e desempenho de qualidade, evitando falhas.</p>"
+  },
+  {
+   "kind": "servico",
+   "slug": "inspecao-nr-13",
+   "title": "Inspeção NR-13",
+   "sort": 5,
+   "summary": "Inspeção de segurança e operação de vasos de pressão, caldeiras e tubulações, da consultoria à documentação obrigatória.",
+   "image": "images/2019/01/31/inspecao.jpg",
+   "image2": "images/2019/01/31/inspecaodetalhes.jpg",
+   "content": "<h2>O que é a NR-13?</h2><p>NR-13 é a norma regulamentadora 13 do Ministério do Trabalho e Emprego do Brasil, e tem como objetivo condicionar a inspeção de segurança e operação de vasos de pressão, caldeiras e tubulações.</p><p>A inspeção NR-13 deve sempre ser seguida conforme prevê a lei. Entretanto, não se trata apenas de obediência, e sim de segurança. Esse serviço é importantíssimo para evitar e também minimizar danos e riscos, além de preservar o equipamento e seus sistemas.</p><p>Com isso em mente, a DMS oferece aos seus clientes serviços especializados e profissionais treinados que realizam desde a consultoria e orientação sobre a NR-13 até o levantamento e elaboração da documentação obrigatória e todas as inspeções necessárias para a segurança dos equipamentos e colaboradores envolvidos no sistema.</p>",
+   "list1_title": "Exemplos de equipamentos que atendemos",
+   "list1": "Gerador de Vapor (Caldeira)\nEvaporador\nAutoclave\nCondensador\nReservatório de ar comprimido\nDigestor\nReservatório de GLP\nTubulações",
+   "list2_title": "Serviços realizados",
+   "list2": "Exame Visual Externo\nExame Visual Interno\nMedição de Espessura por Ultrassom\nEnsaio de Líquido Penetrante\nTeste Hidrostático\nElaboração e reconstituição de prontuário\nConfecção de Relatório conforme NR-13"
+  },
+  {
+   "kind": "produto",
+   "title": "Datalogger de Temperatura à Prova d'Água - AK170",
+   "slug": "datalogger-de-temperatura-ak170",
+   "summary": "O monitoramento das condições dos ambientes são de extrema relevância  em diversas áreas. Este acompanhamento exerce grande influência no transporte e no armazenamento de mercadorias, assim como, o bem estar e produtividade de funcionários, que tem ligação direta com a temperatura e umidade as quais",
+   "content": "<p>O monitoramento das condições dos ambientes são de extrema relevância  em diversas áreas. Este acompanhamento exerce grande influência no transporte e no armazenamento de mercadorias, assim como, o bem estar e produtividade de funcionários, que tem ligação direta com a temperatura e umidade as quais estão expostos.</p><p>Estes instrumentos são uma importante ferramenta para garantir a integridade de pessoas e a qualidade de uma grande gama de produtos. Geralmente são usados em transporte de cargas, tais como: Vacinas, sorvetes, carnes, medicamentos e em ambientes controlados de trabalho, como: laboratórios, frigoríficos, salas de TI, dentre outros.</p><p>O uso de dataloggers pode evitar perdas e garantir maior lucratividade. O instrumento realiza os registros de forma automática e permite o download destes dados em um PC, assim evita gasto de tempo com anotações e o uso, e incertezas, de planilhas.</p><p>O datalogger AK170 com conexão USB direta com o PC, com exatidão de ±0.5°C, medição de -30 a 85°C e resolução de 0.1°C. Memória para 43000 registros, registros de máxima e mínima e configuração de alarmes de alta (High) e baixa (Low). Possui capa protetora transparente com anel de vedação. Ideal para câmaras frias e transporte de produtos perecíveis.</p>",
+   "image": "images/2019/02/08/datalogger.jpg",
+   "specs": "Resolução: 0.1 °C\nExatidão: ± 0.5 °C\nIntervalo entre registros: 2 segundos a 24 horas (configurável)\nDimensões: 125 x 28 x 22 mm\nÍndice de proteção: IP67 (à prova d'água)\nAcessórios: Suporte para fixação na parede\nFaixa de medição: -30 a 85 °C\nMemória interna: 43.000 registros\nIntervalo entre leituras: 2 segundos a 24 horas (configurável)\nPeso: 60 gramas\nAlimentação: 3.6V (bateria de lítio)\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Seleção °C / °F\nRegistros de máximas e mínimas\nAlarmes de alta e baixa configuráveis\nSinalização dos alarmes via LEDs (High e Low)\nIndicação do nível de bateria\nConexão USB direta (sem uso de interface ou cabo)\nInclui software para configurações e descarregamento dos dados registrados\nSoftware compatível com Windows XP, 7, 8.1 e 10\nMostra temperatura atual, registros de máxima/mínima e alarmes de alta/baixa no visor\nPossui capa protetora transparente e anel de vedação para garantir a sua hermeticidade",
+   "sort": 1
+  },
+  {
+   "kind": "produto",
+   "title": "Termo-Higrômetro com Sonda Externa Simpla - TH02",
+   "slug": "termo-higrometro-com-sonda-externa-simpla-th02",
+   "summary": "Termo-higrômetro com sonda externa da linha Simpla.",
+   "content": "<p>Termo-higrômetro com sonda externa da linha Simpla.</p><p>Conta com seleção °C / °F, registros de máximas e mínimas, apoio retrátil, furação traseira com encaixe (para fixação em parede) e indicação das condições ambiente: comfort (confortável), dry (seco) e wet (úmido)</p>",
+   "image": "images/2019/02/08/termohigrometrosonda.jpg",
+   "specs": "Resolução: 0.1 °C 1% UR\nUmidade operação: 20 a 90% UR (sem condensação)\nTemperatura de operação: -10 °C a 50 °C\nDimensões (L x A x P): 70 x 110 x 20 mm\nExatidão: ±1 °C ±5% UR\nAlimentação: 1.5Vdc (1 pilha AAA alcalina)\nPeso: 90 gramas (com pilha)\nAcessórios opcionais: Certificado de Calibração Rastreável\nFaixas de medição: -10 a 50 °C (temperatura interna) / -50 a 70 °C (temperatura externa) 20 a 90% UR",
+   "list1_title": "Funções",
+   "list1": "Seleção °C / °F\nRegistro de máxima e mínima\nApoio retrátil e furação traseira com encaixe (para fixação na parede)\nIndicação das condições ambiente, comfort (confortável), dry (seco) e wet (úmido)",
+   "sort": 2
+  },
+  {
+   "kind": "produto",
+   "title": "Termômetro com Alarme para Freezer/Geladeira - AK22",
+   "slug": "termometro-com-alarme-para-freezer-geladeira-ak22",
+   "summary": "O Termômetro com Alarme AK22 é um simples e prático instrumento de medição de temperatura com escala de -50 a 70°C (sonda) e -20 a 70º (ambiente).",
+   "content": "<p>O Termômetro com Alarme AK22 é um simples e prático instrumento de medição de temperatura com escala de -50 a 70°C (sonda) e -20 a 70º (ambiente).</p><p>Possui base magnética, que permite a fixação em superfícies metálicas, facilitando as medições.</p><p>Com amplo visor de LCD, esse modelo possui registros de máxima e mínima e alarme configurável de temperatura alta e baixa para sonda externa.</p><p>Aplicações do AK22:</p><p>Indicado para medições de temperatura ambiente, balcões frigoríficos, câmaras frias, adegas, armários, gabinetes, terráreos, chocadeiras, depósitos, armazéns, escritórios, veículos, estufas, piscinas, aquários, etc.</p>",
+   "image": "images/2019/02/08/termometroalarme.jpg",
+   "specs": "Resolução: 0.1 °C\nExatidão: ±1 °C\nDimensões (L x A x P): 64 x 63 x 15 mm\nUmidade de operação: 10 a 90% UR (sem condensação)\nFaixa de medição: -20 a 70 °C (ambiente) e -50 a 70 °C (sonda)\nAlimentação: 1.5V (1 pilha AAA)\nComprimento do cabo do sensor: 1,9 m\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Seleção °C / °F\nRegistros de máxima e mínima\nSeleção da temperatura (IN ou OUT)\nAlarme configurável de temperatura alta e baixa para temperatura externa (OUT)",
+   "sort": 3
+  },
+  {
+   "kind": "produto",
+   "title": "Termômetro Digital tipo Espeto Simpla - TE07",
+   "slug": "termometro-digital-tipo-espeto-simpla-te07",
+   "summary": "Termômetro tipo espeto com haste de penetração de aço inox com 148mm de comprimento.",
+   "content": "<p>Termômetro tipo espeto com haste de penetração de aço inox com 148mm de comprimento.</p><p>Faixa de medição de -50 a 300°C.</p><p>Registros de máxima e mínima.</p>",
+   "image": "images/2019/02/08/termometoespeto.jpg",
+   "specs": "Resolução: 0.1 °C (-50 a 199.9 °C) e 1 °C (200 a 300 °C)\nExatidão: ±1 °C (-50 a 149.9 °C) e ±1% (150 a 300 °C)\nDimensões (L x A x P): 237 x 22 x 22 mm\nUmidade de operação: 10 a 90% UR (sem condensação)\nAlimentação: 1.5V (1 x LR44)\nFaixa de medição: -50 a 300 °C\nHaste: 148 mm (comprimento) x 4 mm (diâmetro)\nPeso: 25 gramas (com pilhas)\nTemperatura de operação: 0 a 50 °C\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Seleção °C / °F\nRegistros de máxima e mínima\nCongelamento da leitura -HOLD",
+   "sort": 4
+  },
+  {
+   "kind": "produto",
+   "title": "Termômetro Digital tipo Espeto Resistente à Água - TE02",
+   "slug": "termometro-digital-tipo-espeto-resistente-a-agua-te02",
+   "summary": "Termômetro tipo espeto com haste de penetração de aço inox com 115mm de comprimento.",
+   "content": "<p>Termômetro tipo espeto com haste de penetração de aço inox com 115mm de comprimento.</p><p>Faixa de medição de -50 a 200°C.</p><p>Registros de máxima e mínima.</p>",
+   "image": "images/2019/02/08/temometroespetoagua.jpg",
+   "specs": "Resolução: 0.1 °C (-50 a 100°C) e 0.5 °C (100 a 200 °C)\nExatidão: ±1 °C (-20 a 150 °C) e ±2 °C (restante da faixa)\nDimensões (L x A x P): 21 x 19 x 200 mm\nUmidade de operação: 10 a 90% UR (sem condensação)\nPeso: 38 gramas\nFaixa de medição: -50 a 200 °C\nAlimentação: 1.5V (1x LR44)\nHaste: 115 mm (comprimento) x 3.8 (diâmetro)\nTemperatura de operação: -10 a 50 °C\nGrau de proteção: IP65 (resistente à água)\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Seleção °C / °F\nRegistros de máxima e mínima\nReset",
+   "sort": 5
+  },
+  {
+   "kind": "produto",
+   "title": "Termômetro Infravermelho (-50 a 380 °C) Simpla - TI38",
+   "slug": "termometro-infravermelho-50-a-380-c-simpla-ti38",
+   "summary": "O Simpla TI38 é um termômetro infravermelho ideal para o monitoramento da temperatura de alimentos e/ou produtos que necessitem de medição à distância. Por efetuar suas medições sem contato físico, este instrumento evita possíveis contaminações e danos à embalagens, além de garantir a segurança em m",
+   "content": "<p>O Simpla TI38 é um termômetro infravermelho ideal para o monitoramento da temperatura de alimentos e/ou produtos que necessitem de medição à distância. Por efetuar suas medições sem contato físico, este instrumento evita possíveis contaminações e danos à embalagens, além de garantir a segurança em medições de temperaturas muito elevadas.</p><p>Possui mira laser, faixa de medição de -50 a 380°C com resolução de 0.1°C, distância focal de 8:1, registros de máxima de mínima e visor com backlight.</p>",
+   "image": "images/2019/02/08/termoinfra.jpg",
+   "specs": "Resolução: 0.1 °C\nExatidão: ±1.5 °C (0 a 100 °C), ±1.5% (100 a 380 °C) e ±3 °C (-50 a 0 °C)\nDimensões (L x A x P): 45 x 155 x 85 mm\nUmidade de operação: 10 a 95% UR (sem condensação)\nDistância focal: D:S = 8:1\nResposta espectral: 8 a 14 µm\nFaixa de medição: -50 a 380 °C\nAlimentação: 3Vdc (2 pilha AAA)\nEmissividade: 0.80 ou 0.95\nTemperatura de operação: 0 a 40 °C\nTempo de resposta: 0.5 segundos\nPeso: 136 gramas\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Seleção da unidade de temperatura (°C / °F)\nMira laser\nCongelamento automático de leitura (auto HOLD)\nIluminação do visor (backlight)\nDesligamento automático após 20 segundos de inatividade\nRegistros de máxima e mínima\nIndicação de pilhas fraca\nAjuste offset de temperatura (±5°C)",
+   "sort": 6
+  },
+  {
+   "kind": "produto",
+   "title": "Termômetro Infravermelho (-50 a 550 °C) Simpla - TI55",
+   "slug": "termometro-infravermelho-50-a-550-c-simpla-ti55",
+   "summary": "O Simpla TI55 é um termômetro infravermelho ideal para o monitoramento da temperatura de alimentos e/ou produtos que necessitem de medição à distância. Por efetuar suas medições sem contato físico, este instrumento evita possíveis contaminações e danos à embalagens, além de garantir a segurança em m",
+   "content": "<p>O Simpla TI55 é um termômetro infravermelho ideal para o monitoramento da temperatura de alimentos e/ou produtos que necessitem de medição à distância. Por efetuar suas medições sem contato físico, este instrumento evita possíveis contaminações e danos à embalagens, além de garantir a segurança em medições de temperaturas muito elevadas.</p><p>O instrumento possui mira laser, faixa de medição de -50 a 550°C com resolução de 0.1°C, distância focal de 8:1 e visor com  backlight.</p><p>Além disso, realiza registros de máxima de mínima, conta com alarmes para máxima e mínima (HAL / LAL), cálculo de temperatura média (AVG) e ajuste offset de temperatura (±3ºC)</p>",
+   "image": "images/2019/02/08/termoinfra1.jpg",
+   "specs": "Resolução: 0.1 °C\nExatidão: ±1.5 °C (0 a 100 °C), ±1.5% (100 a 550 °C) e ±3 °C (-50 a 0 °C)\nDimensões (L x A x P): 45 x 155 x 85 mm\nUmidade de operação: 10 a 95% UR (sem condensação)\nDistância focal: D:S = 8:1\nResposta espectral: 8 a 14 µm\nFaixa de medição: -50 a 550 °C\nAlimentação: 3Vdc (2 pilha AAA)\nEmissividade: 0.10 ou 1.00\nTemperatura de operação: 0 a 40 °C\nTempo de resposta: 0.5 segundos\nPeso: 150 gramas\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Seleção da unidade de temperatura (°C / °F)\nMira laser\nCongelamento automático de leitura (auto HOLD)\nIluminação do visor (backlight)\nCálculo de temperatura média (AVG)\nRegistros de máxima e mínima\nIndicação de pilhas fracas\nAjuste offset de temperatura (±3°C)\nCálculo da diferença entre máxima e mínima (DIF)\nAlarme de temperatura máxima e mínima (HAL / LAL)",
+   "sort": 7
+  },
+  {
+   "kind": "produto",
+   "title": "Cronômetro Digital - AK68",
+   "slug": "cronometro-digital-ak68",
+   "summary": "O Cronômetro Digital AK68 é indicado para o segmento esportivo, e na indústria, com a finalidade de registrar o tempo de alguns processos onde é relevante o controle da produtividade.",
+   "content": "<p>O Cronômetro Digital AK68 é indicado para o segmento esportivo, e na indústria, com a finalidade de registrar o tempo de alguns processos onde é relevante o controle da produtividade.</p><p>Esse modelo possui as funções de cronômetro progressivo, “split” (medições parciais de tempo), relógio, alarme de hora cheia, alarme diário ajustável e calendário com dias da semana. Este produto acompanha pilha e cordão para pescoço.</p>",
+   "image": "images/2019/02/01/cronometro11.jpg",
+   "specs": "Resolução: 1/100s (até 30min) e 1s (acima de 30min)\nUmidade operação: 10 a 90% UR (sem condensação)\nDimensões (L x A x P): 65 x 80 x 21 mm\nTemperatura de operação: 0 a 50 °C\nAlimentação: 1.5V (1 pilha LR44)\nPeso: 20 gramas\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": "Funções",
+   "list1": "Cronômetro progressivo\nAlarme de hora cheia\nSplit (medições parciais de tempo)\nAlarme diária ajustável\nRelógio\nCalendário",
+   "sort": 8
+  },
+  {
+   "kind": "produto",
+   "title": "Régua de Desempeno",
+   "slug": "regua-de-desempeno",
+   "summary": "Para acabamentos de pisos, paredes e azulejos - construção civil em geral",
+   "content": "<p>Para acabamentos de pisos, paredes e azulejos - construção civil em geral</p>",
+   "image": "images/2019/02/08/reguadesempeno1.jpg",
+   "specs": "Uso / aplicações: Para acabamento em construção civil\nLinhas / modelos: Réguas\nComposição: Alumínio\nDimensões / Peso: 0.305 G/M até 2 m.\nDesempeno: Resistente à corrosão\nVantagens: Não sofre corrosão, fácil limpeza e fácil instalação\nAcabamento / Cores: Natural\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 9
+  },
+  {
+   "kind": "produto",
+   "title": "Régua de Nível",
+   "slug": "regua-de-nivel",
+   "summary": "A Régua de Alumínio de Nível é ideal para verificar verticalidade de superfícies rebocadas, instalação de farois e perfis para reboco, marcação de superfícies para fazer betonhilha. Cabos muito confortáveis em uso. Rigidez adicional e obtida pela presença de nervura.",
+   "content": "<p>A Régua de Alumínio de Nível é ideal para verificar verticalidade de superfícies rebocadas, instalação de farois e perfis para reboco, marcação de superfícies para fazer betonhilha. Cabos muito confortáveis em uso. Rigidez adicional e obtida pela presença de nervura.</p>",
+   "image": "images/2019/02/01/reguanivel.jpg",
+   "specs": "Uso / aplicações: Para acabamento em construção civil\nLinhas / modelos: Réguas\nComposição: Alumínio\nDimensões: Até 2 m.\nDesempeno: Resistente à corrosão\nVantagens: Não sofre corrosão, fácil limpeza e fácil instalação\nAcabamento / Cores: Natural\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 10
+  },
+  {
+   "kind": "produto",
+   "title": "Esquadro",
+   "slug": "esquadro",
+   "summary": "Esquadro, cabo de alumínio, graduação: mm/pol. com gravação em baixo relevo, comprimento: 12\" (300 mm)",
+   "content": "<p>Esquadro, cabo de alumínio, graduação: mm/pol. com gravação em baixo relevo, comprimento: 12\" (300 mm)</p>",
+   "image": "images/2019/02/01/esquadro1.jpg",
+   "specs": "Angulação: Cabo projetado para uso a 45°\nMaterial: Em aço zincado e alumínio injetado\nComprimento: Até 30 centímetros\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 11
+  },
+  {
+   "kind": "produto",
+   "title": "Escala de Aço",
+   "slug": "escala-de-aco",
+   "summary": "Escala métrica em Aço Inox.",
+   "content": "<p>Escala métrica em Aço Inox.</p><p>Marcações em Cm e mm, (total de 500mm)</p>",
+   "image": "images/2019/02/01/escalaaco.jpg",
+   "specs": "Marcas: Diversas\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 12
+  },
+  {
+   "kind": "produto",
+   "title": "Prumo de Face",
+   "slug": "prumo-de-face",
+   "summary": "De nada adianta uma parede estar super bem feita se ela estiver torta. É por isso que o prumo não pode faltar na caixa de ferramentas de todo bom pedreiro. A ferramenta certa para você que trabalha na construção civil ou com pequenos reparos. Prumo em aço carbono, niquelado de alta resistência, calç",
+   "content": "<p>De nada adianta uma parede estar super bem feita se ela estiver torta. É por isso que o prumo não pode faltar na caixa de ferramentas de todo bom pedreiro. A ferramenta certa para você que trabalha na construção civil ou com pequenos reparos. Prumo em aço carbono, niquelado de alta resistência, calço guia em madeira e com cordão de nylon de 2 metros.</p>",
+   "image": "images/2019/02/01/prumo-face.jpg",
+   "specs": "Calço: Calço guia em madeira\nCordão: Cordão contendo 2 metros, em nylon de alta resistência\nCorpo: Corpo feito em aço carbono\nMarca: Diversas\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 13
+  },
+  {
+   "kind": "produto",
+   "title": "Prumo de Centro",
+   "slug": "prumo-de-centro",
+   "summary": "Prumo de centro é indicado para marcação e verificação de linhas, ângulos e superfícies verticais, em operações de pintura e construções. Possui corpo feito em aço com revestimento de zinco.",
+   "content": "<p>Prumo de centro é indicado para marcação e verificação de linhas, ângulos e superfícies verticais, em operações de pintura e construções. Possui corpo feito em aço com revestimento de zinco.</p>",
+   "image": "images/2019/02/01/prumocentro.jpg",
+   "specs": "Peso: Prumo de centro de até 400g\nCordão: Cordão contendo até 5 metros, em nylon\nCorpo: Corpo feito em aço\nMarca: Diversas\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 14
+  },
+  {
+   "kind": "produto",
+   "title": "Trena",
+   "slug": "trena",
+   "summary": "Trena de fita, possui trava ideal para medições em geral",
+   "content": "<p>Trena de fita, possui trava ideal para medições em geral</p>",
+   "image": "images/2019/02/01/trena1.jpg",
+   "specs": "Características: Passíveis de aferição e calibração\nResistência: Material resistente a impacto\nPrecisão: Gancho de marco zero para maior precisão\nMarca: Diversas\nMola: Mola com tratamento térmico para uma vida útil mais longa\nBotão: Botão de trava deslizante de fácil acesso\nMobilidade: Cinta para melhor mobilidade e manejo\nAcessórios opcionais: Certificado de Calibração Rastreável",
+   "list1_title": null,
+   "list1": null,
+   "sort": 15
+  }
+ ],
+ "blocks": [
+  {
+   "kind": "slide",
+   "title": "Calibrações e Inspeções",
+   "subtitle": "Nós podemos te ajudar!",
+   "text": "Calibrações e inspeção industrial. Mantenha sua empresa regularizada!",
+   "url": "/contato/",
+   "icon": "Entre em contato",
+   "image": "images/2019/01/30/slide-5.jpg",
+   "sort": 1
+  },
+  {
+   "kind": "slide",
+   "title": "Serviços",
+   "subtitle": "Veja o que oferecemos para sua empresa",
+   "text": "Conheça nosso trabalho e cada particularidade dos nossos serviços. Melhore sua empresa cada vez mais!",
+   "url": "/servicos/",
+   "icon": "Saiba mais",
+   "image": "images/2019/01/30/slide-6.jpg",
+   "sort": 2
+  },
+  {
+   "kind": "slide",
+   "title": "Produtos",
+   "subtitle": "Tudo que você precisa",
+   "text": "Veja a relação de produtos que oferecemos e não perca tempo de trabalho: equipe-se agora mesmo!",
+   "url": "/produtos/",
+   "icon": "Saiba mais",
+   "image": "images/2019/01/30/slide-2.jpg",
+   "sort": 3
+  },
+  {
+   "kind": "diferencial",
+   "title": "Baixo custo",
+   "icon": "money",
+   "text": "Soluções que cabem no orçamento da sua empresa.",
+   "sort": 1
+  },
+  {
+   "kind": "diferencial",
+   "title": "Especialização",
+   "icon": "shield",
+   "text": "Equipe dedicada à metrologia e às inspeções NR-13.",
+   "sort": 2
+  },
+  {
+   "kind": "diferencial",
+   "title": "Técnica",
+   "icon": "gear",
+   "text": "Procedimentos e padrões de acordo com as normas.",
+   "sort": 3
+  },
+  {
+   "kind": "diferencial",
+   "title": "Experiência",
+   "icon": "bolt",
+   "text": "Conhecimento técnico unido à experiência de mercado.",
+   "sort": 4
+  },
+  {
+   "kind": "diferencial",
+   "title": "Soluções inovadoras",
+   "icon": "idea",
+   "text": "Tecnologia de ponta para medir com confiança.",
+   "sort": 5
+  },
+  {
+   "kind": "diferencial",
+   "title": "Cursos",
+   "icon": "book",
+   "text": "Capacitação para a sua equipe.",
+   "sort": 6
+  }
+ ],
+ "pages": [
+  {
+   "slug": "empresa",
+   "title": "Empresa",
+   "heading": "Quem somos",
+   "content": "<h2>Quem somos</h2><p>A empresa DMS Calibrações e Inspeções nasceu da união do conhecimento técnico com a experiência no mercado nas áreas de metrologia e inspeções NR-13. Nosso objetivo é buscar os anseios e necessidades dos mais variados tipos de clientes. Com nossa experiência, vontade e criatividade, temos como principal objetivo prover soluções inovadoras e de baixo custo para os nossos clientes.</p><p>Somos uma empresa experiente, cheia de ideias, talentos e sonhos, e estamos prontos para compartilhá-los. A DMS Calibrações e Inspeções é uma empresa que nasceu de um sonho. Um sonho que não foi deixado apenas ser sonho. Pessoas unidas pela amizade, talento e pela confiança no trabalho se juntaram para fazer aquilo que gostam.</p><p>Por sermos uma empresa formada por pessoas que fazem o que gostam, nós acreditamos que podemos motivar outras pessoas e, juntos, criar algo grande, desafiante e inovador.</p>",
+   "image": "images/2019/01/30/quem-somos.jpg"
+  },
+  {
+   "slug": "contato",
+   "title": "Contato",
+   "heading": "Fale conosco",
+   "content": "<p>Nos envie seu feedback, peça mais informações ou agende uma visita à sua empresa.</p>"
+  },
+  {
+   "slug": "politica-de-privacidade",
+   "title": "Política de Privacidade",
+   "heading": "Política de Privacidade",
+   "content": "<p>Esta página explica como a DMS Calibrações e Inspeções trata as informações enviadas pelo site.</p><h2>Formulário de contato</h2><p>Os dados enviados pelo formulário (nome, empresa, e-mail, telefone e mensagem) são usados apenas para responder ao seu contato e não são vendidos nem repassados a terceiros.</p><h2>Cookies</h2><p>Usamos cookies necessários para o funcionamento do site. Cookies de estatística (Google Analytics) só são ativados se você aceitar no aviso de cookies.</p><h2>Seus direitos</h2><p>Você pode pedir a correção ou exclusão dos seus dados a qualquer momento pelo e-mail de contato informado no site.</p>"
+  }
+ ]
+}

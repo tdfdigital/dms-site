@@ -1,0 +1,97 @@
+CREATE TABLE IF NOT EXISTS users (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  email VARCHAR(190) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  role VARCHAR(20) NOT NULL DEFAULT 'editor',
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  totp_secret VARCHAR(64) NULL,
+  last_login_at DATETIME NULL,
+  created_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS login_attempts (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  ip VARCHAR(45) NOT NULL,
+  email VARCHAR(190) NOT NULL,
+  success TINYINT(1) NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL,
+  KEY idx_ip (ip, created_at),
+  KEY idx_email (email, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS settings (
+  k VARCHAR(80) PRIMARY KEY,
+  v MEDIUMTEXT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS items (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  kind VARCHAR(20) NOT NULL,
+  title VARCHAR(300) NOT NULL,
+  slug VARCHAR(220) NOT NULL,
+  summary VARCHAR(600) NULL,
+  content MEDIUMTEXT NULL,
+  image VARCHAR(255) NULL,
+  image2 VARCHAR(255) NULL,
+  list1_title VARCHAR(200) NULL,
+  list1 TEXT NULL,
+  list2_title VARCHAR(200) NULL,
+  list2 TEXT NULL,
+  specs TEXT NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'published',
+  sort INT NOT NULL DEFAULT 0,
+  views INT UNSIGNED NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL,
+  updated_at DATETIME NOT NULL,
+  UNIQUE KEY uq_slug (kind, slug),
+  KEY idx_list (kind, status, sort)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS blocks (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  kind VARCHAR(30) NOT NULL,
+  title VARCHAR(300) NULL,
+  subtitle VARCHAR(500) NULL,
+  text TEXT NULL,
+  url VARCHAR(500) NULL,
+  image VARCHAR(255) NULL,
+  icon VARCHAR(40) NULL,
+  sort INT NOT NULL DEFAULT 0,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME NOT NULL,
+  KEY idx_kind (kind, active, sort)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS pages (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(300) NOT NULL,
+  slug VARCHAR(220) NOT NULL UNIQUE,
+  heading VARCHAR(300) NULL,
+  content MEDIUMTEXT NULL,
+  image VARCHAR(255) NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'published',
+  created_at DATETIME NOT NULL,
+  updated_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS messages (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  company VARCHAR(150) NULL,
+  email VARCHAR(190) NULL,
+  phone VARCHAR(60) NULL,
+  subject VARCHAR(200) NULL,
+  body TEXT NULL,
+  item_id INT UNSIGNED NULL,
+  ip VARCHAR(45) NULL,
+  is_read TINYINT(1) NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL,
+  KEY idx_ip (ip, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS password_resets (
+  token_hash CHAR(64) NOT NULL PRIMARY KEY,
+  user_id INT UNSIGNED NOT NULL,
+  expires_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
