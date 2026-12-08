@@ -103,9 +103,7 @@ $on = fn(string $p) => $cur === $p || str_starts_with($cur, $p . '/') ? ' aria-c
     <div>
       <h2>Localização</h2>
       <?php if (setting('address', '')): ?>
-        <div class="map" data-q="<?= e(map_query()) ?>">
-          <button type="button" class="map-btn"><?= icon('pin') ?> Ver mapa</button>
-        </div>
+        <div class="map"><iframe src="https://www.google.com/maps?output=embed&amp;q=<?= e(rawurlencode(map_query())) ?>" title="Mapa: localização da DMS" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
         <a class="foot-route" href="https://www.google.com/maps/search/?api=1&amp;query=<?= e(rawurlencode(map_query())) ?>" target="_blank" rel="noopener"><?= icon('route') ?> Abrir no Google Maps</a>
       <?php endif ?>
       <div class="social"><?php foreach ($social as $k => $url): ?><a href="<?= e($url) ?>" target="_blank" rel="noopener" aria-label="<?= e(ucfirst($k)) ?>"><?= icon($k) ?></a><?php endforeach ?></div>

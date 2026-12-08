@@ -43,7 +43,7 @@
     play();
   }
 
-  // Mapa do Google: só carrega quando a pessoa clica (mais rápido e sem cookies de terceiros antes)
+  // Mapa do Google com botão (não usado mais: o mapa já vem aberto, carregando quando chega na tela)
   $$('.map').forEach(function (m) {
     var b = m.querySelector('.map-btn');
     if (!b) return;

@@ -11,7 +11,7 @@
       <?php if (setting('hours', '')): ?><li><?= icon('clock') ?> <?= e(setting('hours')) ?></li><?php endif ?>
     </ul>
     <?php if (setting('address', '')): ?>
-    <div class="map map-lg" data-q="<?= e(map_query()) ?>"><button type="button" class="map-btn"><?= icon('pin') ?> Ver mapa</button></div>
+    <div class="map map-lg"><iframe src="https://www.google.com/maps?output=embed&amp;q=<?= e(rawurlencode(map_query())) ?>" title="Mapa: localização da DMS" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     <?php endif ?>
   </div>
   <div class="form-card">
