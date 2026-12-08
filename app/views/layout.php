@@ -103,10 +103,10 @@ $on = fn(string $p) => $cur === $p || str_starts_with($cur, $p . '/') ? ' aria-c
     <div>
       <h2>Localização</h2>
       <?php if (setting('address', '')): ?>
-        <div class="map" data-q="<?= e($name . ', ' . setting('address')) ?>">
+        <div class="map" data-q="<?= e(map_query()) ?>">
           <button type="button" class="map-btn"><?= icon('pin') ?> Ver mapa</button>
         </div>
-        <a class="foot-route" href="https://www.google.com/maps/search/?api=1&amp;query=<?= e(rawurlencode($name . ' ' . setting('address'))) ?>" target="_blank" rel="noopener"><?= icon('route') ?> Abrir no Google Maps</a>
+        <a class="foot-route" href="https://www.google.com/maps/search/?api=1&amp;query=<?= e(rawurlencode(map_query())) ?>" target="_blank" rel="noopener"><?= icon('route') ?> Abrir no Google Maps</a>
       <?php endif ?>
       <div class="social"><?php foreach ($social as $k => $url): ?><a href="<?= e($url) ?>" target="_blank" rel="noopener" aria-label="<?= e(ucfirst($k)) ?>"><?= icon($k) ?></a><?php endforeach ?></div>
     </div>

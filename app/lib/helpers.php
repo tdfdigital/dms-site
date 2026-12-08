@@ -264,3 +264,10 @@ function img_url(?string $path, string $size = ''): string
     }
     return '/uploads/' . ltrim($path, '/');
 }
+
+/** Busca usada no mapa: o nome exato do perfil da empresa no Google, para o alfinete aparecer com o nome */
+function map_query(): string
+{
+    $q = trim((string)setting('map_query', ''));
+    return $q !== '' ? $q : 'Dms Calibrações, R. C-160, 680 - Jardim América, Goiânia - GO, 74255-130';
+}

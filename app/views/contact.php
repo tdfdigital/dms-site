@@ -11,7 +11,7 @@
       <?php if (setting('hours', '')): ?><li><?= icon('clock') ?> <?= e(setting('hours')) ?></li><?php endif ?>
     </ul>
     <?php if (setting('address', '')): ?>
-    <div class="map map-lg" data-q="<?= e(site_name() . ', ' . setting('address')) ?>"><button type="button" class="map-btn"><?= icon('pin') ?> Ver mapa</button></div>
+    <div class="map map-lg" data-q="<?= e(map_query()) ?>"><button type="button" class="map-btn"><?= icon('pin') ?> Ver mapa</button></div>
     <?php endif ?>
   </div>
   <div class="form-card">
